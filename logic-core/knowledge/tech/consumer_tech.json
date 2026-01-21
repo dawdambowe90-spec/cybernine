@@ -1,0 +1,52 @@
+[
+  {
+    "id": "def_gaming_laptop",
+    "domain": "consumer_tech",
+    "type": "definition",
+    "term": "Gaming Laptop",
+    "content": "A gaming laptop is a portable computer designed for playing video games, typically featuring high-performance components like a dedicated graphics card (GPU), powerful processor (CPU), and high refresh rate screen.",
+    "tags": ["tech", "computer", "gaming", "hardware"],
+    "confidence": 1.0,
+    "source": "core_tech"
+  },
+  {
+    "id": "def_ultrabook",
+    "domain": "consumer_tech",
+    "type": "definition",
+    "term": "Ultrabook",
+    "content": "An ultrabook is a high-end subnotebook computer defined by Intel, featuring reduced bulk and weight without compromising battery life.",
+    "tags": ["tech", "computer", "laptop", "hardware"],
+    "confidence": 1.0,
+    "source": "core_tech"
+  },
+  {
+    "id": "def_cpu",
+    "domain": "consumer_tech",
+    "type": "definition",
+    "term": "CPU",
+    "content": "The CPU (Central Processing Unit) is the primary component of a computer that acts as its 'brain', executing instructions and calculations.",
+    "tags": ["tech", "hardware", "processor", "chip"],
+    "confidence": 1.0,
+    "source": "core_tech"
+  },
+  {
+    "id": "def_gpu",
+    "domain": "consumer_tech",
+    "type": "definition",
+    "term": "GPU",
+    "content": "A GPU (Graphics Processing Unit) is a specialized electronic circuit designed to manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device.",
+    "tags": ["tech", "hardware", "graphics", "card"],
+    "confidence": 1.0,
+    "source": "core_tech"
+  },
+  {
+    "id": "def_ram",
+    "domain": "consumer_tech",
+    "type": "definition",
+    "term": "RAM",
+    "content": "RAM (Random Access Memory) is a computer's short-term memory, which it uses to handle all active tasks and apps.",
+    "tags": ["tech", "hardware", "memory"],
+    "confidence": 1.0,
+    "source": "core_tech"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "qa_sky_blue",
+    "domain": "general",
+    "type": "definition",
+    "term": "Why is the sky blue?",
+    "content": "The sky is blue due to Rayleigh scattering. Shorter (blue) wavelengths of sunlight are scattered more efficiently by the molecules in the atmosphere than longer (red) wavelengths.",
+    "tags": ["physics", "atmosphere", "light", "color", "scattering", "nature"],
+    "confidence": 1.0,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_sleep_necessity",
+    "domain": "general",
+    "type": "definition",
+    "term": "Can humans live without sleep?",
+    "content": "No, sleep is essential for cognitive function and physical health. Humans cannot survive indefinitely without sleep.",
+    "tags": ["biology", "health", "sleep", "survival", "human body"],
+    "confidence": 1.0,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_yawning",
+    "domain": "general",
+    "type": "definition",
+    "term": "Why do we yawn?",
+    "content": "Yawning helps cool the brain and increase alertness. It is also socially contagious.",
+    "tags": ["biology", "brain", "reflex", "behavior", "cool"],
+    "confidence": 0.9,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_lightning_cause",
+    "domain": "general",
+    "type": "definition",
+    "term": "What causes lightning?",
+    "content": "Lightning is caused by an electrical discharge between clouds or between a cloud and the ground due to charge imbalances.",
+    "tags": ["weather", "physics", "electricity", "storm", "nature"],
+    "confidence": 1.0,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_animals_dream",
+    "domain": "general",
+    "type": "definition",
+    "term": "Do animals dream?",
+    "content": "Yes, many mammals exhibit REM sleep patterns similar to humans, suggesting they do dream.",
+    "tags": ["biology", "animals", "sleep", "brain", "dreams"],
+    "confidence": 0.9,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_water_wet",
+    "domain": "general",
+    "type": "definition",
+    "term": "Why is water wet?",
+    "content": "Water is considered wet because of its ability to adhere to surfaces (adhesion) and itself (cohesion).",
+    "tags": ["physics", "water", "liquids", "properties", "chemistry"],
+    "confidence": 1.0,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_onions_cry",
+    "domain": "general",
+    "type": "definition",
+    "term": "Why do onions make us cry?",
+    "content": "When cut, onions release syn-propanethial-S-oxide, a gas that irritates the eyes and stimulates tear glands.",
+    "tags": ["biology", "chemistry", "food", "eyes", "tears"],
+    "confidence": 1.0,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_earth_age",
+    "domain": "general",
+    "type": "definition",
+    "term": "How old is Earth?",
+    "content": "Earth is approximately 4.5 billion years old.",
+    "tags": ["geology", "history", "planet", "time", "space"],
+    "confidence": 1.0,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_cats_purr",
+    "domain": "general",
+    "type": "definition",
+    "term": "Why do cats purr?",
+    "content": "Cats purr often to express comfort, but they also purr directly to self-soothe or heal bones and tissues with vibration.",
+    "tags": ["animals", "cats", "behavior", "healing", "sound"],
+    "confidence": 0.9,
+    "source": "curiosity_qa_part1"
+  },
+  {
+    "id": "qa_space_sound",
+    "domain": "general",
+    "type": "definition",
+    "term": "Are there sounds in space?",
+    "content": "Space is a vacuum, meaning there is no medium (like air) for sound waves to travel through, so it is silent to human ears.",
+    "tags": ["physics", "space", "sound", "vacuum", "silence"],
+    "confidence": 1.0,
+    "source": "curiosity_qa_part1"
+  }
+]

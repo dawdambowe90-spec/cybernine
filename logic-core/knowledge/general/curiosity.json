@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gen_sky_blue",
+    "domain": "general",
+    "type": "definition",
+    "term": "Why is the sky blue?",
+    "content": "The sky is blue due to Rayleigh scattering. Shorter (blue) wavelengths of sunlight are scattered more efficiently by the molecules in the atmosphere than longer (red) wavelengths.",
+    "tags": ["science", "curiosity", "nature"],
+    "confidence": 1.0,
+    "source": "core_general"
+  },
+  {
+    "id": "gen_capital_france",
+    "domain": "general",
+    "type": "definition",
+    "term": "Capital of France",
+    "content": "The capital of France is Paris.",
+    "tags": ["geography", "fact"],
+    "confidence": 1.0,
+    "source": "core_general"
+  },
+  {
+    "id": "rule_curiosity_value",
+    "domain": "general",
+    "type": "rule",
+    "if": ["intent = inquiry", "topic = unknown"],
+    "then": "Initiate Web Search to Learn",
+    "weight": 0.9,
+    "description": "If the user asks a general question we don't know, we should always search.",
+    "source": "core_general"
+  },
+  {
+    "id": "gen_meaning_life",
+    "domain": "general",
+    "type": "definition",
+    "term": "Meaning of Life",
+    "content": "42 (according to Douglas Adams). In reality, it is a philosophical question concerning the significance of living or existence in general.",
+    "tags": ["philosophy", "humor"],
+    "confidence": 0.9,
+    "source": "core_general"
+  }
+]

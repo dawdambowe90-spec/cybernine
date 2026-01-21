@@ -1,0 +1,59 @@
+[
+  {
+    "id": "formula_accounting_equation",
+    "type": "formula",
+    "term": "Accounting Equation",
+    "expression": "Assets = Capital + Liabilities",
+    "domain": "accounting",
+    "confidence": 1.0,
+    "tags": ["core", "foundation"]
+  },
+  {
+    "id": "formula_gross_profit",
+    "type": "formula",
+    "term": "Gross Profit",
+    "expression": "Gross Profit = Sales - Cost of Goods Sold (COGS)",
+    "domain": "accounting",
+    "confidence": 1.0
+  },
+  {
+    "id": "formula_net_profit",
+    "type": "formula",
+    "term": "Net Profit",
+    "expression": "Net Profit = Gross Profit - Expenses",
+    "domain": "accounting",
+    "confidence": 1.0
+  },
+  {
+    "id": "proc_balance_sheet",
+    "type": "procedure",
+    "term": "Balance Sheet Preparation",
+    "steps": [
+      "List Fixed Assets (calculate 'Net Book Value')",
+      "List Current Assets",
+      "List Current Liabilities",
+      "Calculate Working Capital (Current Assets - Current Liabilities)",
+      "Add Working Capital to Fixed Assets to get Net Assets",
+      "List Financed By: Capital + Net Profit - Drawings + Long Term Liabilities",
+      "Verify Net Assets equals Capital Employed"
+    ],
+    "domain": "accounting",
+    "confidence": 1.0
+  },
+  {
+    "id": "def_asset",
+    "type": "definition",
+    "term": "Asset",
+    "content": "A resource aiming to generate future economic benefits.",
+    "domain": "accounting",
+    "confidence": 1.0
+  },
+  {
+    "id": "def_liability",
+    "type": "definition",
+    "term": "Liability",
+    "content": "A present obligation arising from past events, settling which results in an outflow of resources.",
+    "domain": "accounting",
+    "confidence": 1.0
+  }
+]

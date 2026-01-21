@@ -1,0 +1,28 @@
+{
+  "name": "CyberNine - Personal AI Assistant",
+  "short_name": "CyberNine",
+  "description": "Your personal AI assistant for coding, studying, and daily tasks. Built by Dawda Mbowe.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#a855f7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities", "education"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "New Chat",
+      "short_name": "New Chat",
+      "description": "Start a new conversation",
+      "url": "/?action=new"
+    }
+  ]
+}

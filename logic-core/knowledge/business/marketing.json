@@ -1,0 +1,72 @@
+[
+  {
+    "id": "marketing_4ps",
+    "domain": "marketing",
+    "type": "definition",
+    "term": "4 Ps of Marketing",
+    "content": "The 4 Ps are Product, Price, Place, and Promotion. They represent the key factors a marketer can control.",
+    "tags": ["strategy", "basics"],
+    "confidence": 1.0,
+    "source": "core_business",
+    "core": true
+  },
+  {
+    "id": "marketing_swot",
+    "domain": "marketing",
+    "type": "definition",
+    "term": "SWOT Analysis",
+    "content": "A framework for identifying Strengths, Weaknesses, Opportunities, and Threats to evaluate a company's competitive position.",
+    "tags": ["strategy", "analysis"],
+    "confidence": 1.0,
+    "source": "core_business",
+    "core": true
+  },
+  {
+    "id": "rule_brand_pricing",
+    "domain": "marketing",
+    "type": "rule",
+    "if": ["brand_equity = high", "competition = low"],
+    "then": "Adopt Premium Pricing Strategy",
+    "confidence": 0.9,
+    "weight": 0.8,
+    "description": "Strong brands with low competition can charge more.",
+    "source": "core_business"
+  },
+  {
+    "id": "rule_commodity_pricing",
+    "domain": "marketing",
+    "type": "rule",
+    "if": ["product_type = commodity", "brand_equity = low"],
+    "then": "Adopt Penetration or Competitive Pricing",
+    "confidence": 0.9,
+    "weight": 0.7,
+    "description": "Commodities must compete on price.",
+    "source": "core_business"
+  },
+  {
+    "id": "formula_brand_equity",
+    "domain": "marketing",
+    "type": "formula",
+    "term": "Brand Equity",
+    "expression": "Brand_Value - Brand_Liabilities",
+    "variables": ["Brand_Value", "Brand_Liabilities"],
+    "confidence": 0.95,
+    "source": "core_business"
+  },
+  {
+    "id": "proc_swot_steps",
+    "domain": "marketing",
+    "type": "procedure",
+    "term": "SWOT Execution",
+    "content": "1. Analyze Internal Strengths. 2. Analyze Internal Weaknesses. 3. Analyze External Opportunities. 4. Analyze External Threats.",
+    "steps": [
+      "Identify Strengths (Internal)",
+      "Identify Weaknesses (Internal)",
+      "Identify Opportunities (External)",
+      "Identify Threats (External)"
+    ],
+    "tags": ["process"],
+    "confidence": 1.0,
+    "source": "core_business"
+  }
+]

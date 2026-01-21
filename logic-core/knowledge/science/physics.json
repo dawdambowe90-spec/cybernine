@@ -1,0 +1,42 @@
+[
+  {
+    "id": "physics_newton_2",
+    "domain": "physics",
+    "type": "formula",
+    "term": "Force (Newton's 2nd Law)",
+    "expression": "mass * acceleration",
+    "variables": ["mass", "acceleration"],
+    "confidence": 1.0,
+    "source": "core_science"
+  },
+  {
+    "id": "physics_kinetic_energy",
+    "domain": "physics",
+    "type": "formula",
+    "term": "Kinetic Energy",
+    "expression": "0.5 * mass * velocity * velocity",
+    "variables": ["mass", "velocity"],
+    "confidence": 1.0,
+    "source": "core_science"
+  },
+  {
+    "id": "physics_thermo_def",
+    "domain": "physics",
+    "type": "definition",
+    "term": "Thermodynamics",
+    "content": "The branch of physics that deals with the relationships between heat and other forms of energy.",
+    "tags": ["energy", "heat"],
+    "confidence": 1.0,
+    "source": "core_science"
+  },
+  {
+    "id": "rule_high_force",
+    "domain": "physics",
+    "type": "rule",
+    "if": ["mass > 100", "acceleration > 10"],
+    "then": "High Force Impact Expected",
+    "weight": 0.9,
+    "description": "Large mass moving fast creates high force.",
+    "source": "core_science"
+  }
+]

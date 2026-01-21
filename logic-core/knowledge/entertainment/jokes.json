@@ -1,0 +1,102 @@
+[
+  {
+    "id": "joke_skeleton",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Skeleton Fight Joke",
+    "content": "Why don't skeletons fight? No guts.",
+    "tags": ["joke", "funny", "skeleton", "pun", "halloween"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_brain_no",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Brain Relax Joke",
+    "content": "I told my brain to relax—it said 'no.'",
+    "tags": ["joke", "funny", "brain", "relax", "relatable"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_seafood_diet",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Seafood Diet Joke",
+    "content": "I'm on a seafood diet. I see food, I eat it.",
+    "tags": ["joke", "funny", "food", "diet", "pun"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_math_cry",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Sad Math Book Joke",
+    "content": "Why did the math book cry? Too many problems.",
+    "tags": ["joke", "funny", "math", "school", "pun"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_scarecrow_win",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Scarecrow Award Joke",
+    "content": "Why did the scarecrow win an award? Because he was outstanding in his field.",
+    "tags": ["joke", "funny", "farm", "pun", "work"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_stairs_trust",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Stairs Joke",
+    "content": "I hate stairs—they're always up to something.",
+    "tags": ["joke", "funny", "pun", "one-liner"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_parallel_lines",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Parallel Lines Joke",
+    "content": "Parallel lines have so much in common. It's a shame they'll never meet.",
+    "tags": ["joke", "funny", "math", "pun"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_coffee_mugged",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Coffee Police Report Joke",
+    "content": "Why did the coffee file a police report? It got mugged.",
+    "tags": ["joke", "funny", "coffee", "pun"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_six_seven_eight",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Seven Eight Nine Joke",
+    "content": "Why was six afraid of seven? Because seven ate nine.",
+    "tags": ["joke", "funny", "math", "classic", "numbers"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  },
+  {
+    "id": "joke_catch_fog",
+    "domain": "entertainment",
+    "type": "definition",
+    "term": "Fog Joke",
+    "content": "I tried to catch fog yesterday. Mist.",
+    "tags": ["joke", "funny", "weather", "pun"],
+    "confidence": 1.0,
+    "source": "jokes_part1"
+  }
+]

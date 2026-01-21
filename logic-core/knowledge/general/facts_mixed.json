@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fact_honey_spoiling",
+    "domain": "general",
+    "type": "definition",
+    "term": "Honey Spoilage",
+    "content": "Honey never spoils. Archaeologists have found pots of honey in ancient Egyptian tombs that are over 3,000 years old and still perfectly edible.",
+    "tags": ["food", "preservation", "history", "biology", "sweet", "rot", "expire"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_banana_berry",
+    "domain": "general",
+    "type": "definition",
+    "term": "Banana Classification",
+    "content": "Botanically, bananas are berries, while strawberries are not. True berries develop from a single flower with one ovary.",
+    "tags": ["fruit", "biology", "plants", "botany", "food", "classification"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_octopus_hearts",
+    "domain": "general",
+    "type": "definition",
+    "term": "Octopus Anatomy",
+    "content": "Octopuses have three hearts. Two pump blood to the gills, while one pumps it to the rest of the body.",
+    "tags": ["biology", "animals", "ocean", "anatomy", "sea life"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_eiffel_tower",
+    "domain": "general",
+    "type": "definition",
+    "term": "Eiffel Tower Height",
+    "content": "The Eiffel Tower can be 15 cm taller during the summer due to thermal expansion of the iron.",
+    "tags": ["physics", "structures", "heat", "expansion", "landmarks", "paris"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_venus_day",
+    "domain": "general",
+    "type": "definition",
+    "term": "Venus Rotation",
+    "content": "A day on Venus is longer than a year on Venus. It takes 243 Earth days to rotate once but only 225 Earth days to orbit the Sun.",
+    "tags": ["space", "planets", "astronomy", "time", "solar system"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_wombat_poop",
+    "domain": "general",
+    "type": "definition",
+    "term": "Wombat Feces",
+    "content": "Wombat poop is cube-shaped. This prevents it from rolling away and marks their territory.",
+    "tags": ["animals", "biology", "nature", "scat", "australia"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_chess_atoms",
+    "domain": "general",
+    "type": "definition",
+    "term": "Chess Complexity",
+    "content": "There are more possible iterations of a game of chess than there are atoms in the known universe.",
+    "tags": ["math", "games", "complexity", "universe", "statistics"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_hot_water_freeze",
+    "domain": "general",
+    "type": "definition",
+    "term": "Mpemba Effect",
+    "content": "Hot water can freeze faster than cold water under certain conditions, known as the Mpemba effect.",
+    "tags": ["physics", "water", "ice", "temperature", "science"],
+    "confidence": 0.9,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_shark_trees",
+    "domain": "general",
+    "type": "definition",
+    "term": "Shark Evolution",
+    "content": "Sharks existed before trees. Sharks appeared around 400 million years ago, while trees appeared closer to 350 million years ago.",
+    "tags": ["history", "evolution", "biology", "animals", "timeline"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  },
+  {
+    "id": "fact_sloth_breath",
+    "domain": "general",
+    "type": "definition",
+    "term": "Sloth Breath",
+    "content": "Sloths can hold their breath longer than dolphins can. Sloths can slow their heart rate and hold breath for 40 minutes underwater.",
+    "tags": ["animals", "biology", "water", "mammals", "nature"],
+    "confidence": 1.0,
+    "source": "general_facts_part1"
+  }
+]

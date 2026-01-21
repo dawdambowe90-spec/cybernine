@@ -1,0 +1,42 @@
+[
+  {
+    "id": "psych_maslow",
+    "domain": "psychology",
+    "type": "definition",
+    "term": "Maslow's Hierarchy of Needs",
+    "content": "A motivational theory in psychology comprising a five-tier model of human needs: Physiological, Safety, Belongingness, Esteem, and Self-actualization.",
+    "tags": ["motivation", "theory"],
+    "confidence": 1.0,
+    "source": "core_life"
+  },
+  {
+    "id": "psych_bias_confirmation",
+    "domain": "psychology",
+    "type": "definition",
+    "term": "Confirmation Bias",
+    "content": "The tendency to interpret new evidence as confirmation of one's existing beliefs or theories.",
+    "tags": ["cognitive_bias", "error"],
+    "confidence": 1.0,
+    "source": "core_life"
+  },
+  {
+    "id": "rule_loss_aversion",
+    "domain": "psychology",
+    "type": "rule",
+    "if": ["risk = high", "potential_loss > potential_gain"],
+    "then": "User will avoid action due to Loss Aversion",
+    "weight": 0.85,
+    "description": "Pain of losing is psychologically twice as powerful as the pleasure of gaining.",
+    "source": "core_life"
+  },
+  {
+    "id": "psych_dunning_kruger",
+    "domain": "psychology",
+    "type": "definition",
+    "term": "Dunning-Kruger Effect",
+    "content": "A cognitive bias where people with low ability at a task overestimate their ability.",
+    "tags": ["cognitive_bias"],
+    "confidence": 0.95,
+    "source": "core_life"
+  }
+]

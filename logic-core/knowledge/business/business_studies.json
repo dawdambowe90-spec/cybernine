@@ -1,0 +1,81 @@
+[
+  {
+    "id": "def_business",
+    "type": "definition",
+    "term": "Business",
+    "content": "An activity involved in the production and distribution of goods and services to satisfy human wants at a profit.",
+    "domain": "business_studies",
+    "tags": ["core", "introduction"],
+    "confidence": 1.0
+  },
+  {
+    "id": "def_production",
+    "type": "definition",
+    "term": "Production",
+    "content": "The creation of utility; the process of transforming raw materials into finished goods.",
+    "domain": "business_studies",
+    "tags": ["core"],
+    "confidence": 1.0
+  },
+  {
+    "id": "def_factors_of_production",
+    "type": "definition",
+    "term": "Factors of Production",
+    "content": "Resources used to produce goods and services: Land, Labor, Capital, and Enterprise.",
+    "domain": "business_studies",
+    "tags": ["core", "economics"],
+    "confidence": 1.0
+  },
+  {
+    "id": "def_land",
+    "type": "definition",
+    "term": "Land",
+    "content": "All natural resources provided by nature (e.g., soil, water, minerals). Reward: Rent.",
+    "domain": "business_studies",
+    "tags": ["factor"],
+    "confidence": 1.0
+  },
+  {
+    "id": "def_labor",
+    "type": "definition",
+    "term": "Labor",
+    "content": "Human mental and physical effort directed towards production. Reward: Wages/Salaries.",
+    "domain": "business_studies",
+    "tags": ["factor"],
+    "confidence": 1.0
+  },
+  {
+    "id": "def_capital",
+    "type": "definition",
+    "term": "Capital",
+    "content": "Man-made assets used in production (e.g., machinery, money, buildings). Reward: Interest.",
+    "domain": "business_studies",
+    "tags": ["factor"],
+    "confidence": 1.0
+  },
+  {
+    "id": "def_enterprise",
+    "type": "definition",
+    "term": "Enterprise",
+    "content": "The factor that organizes the other three factors and bears the risk. Reward: Profit.",
+    "domain": "business_studies",
+    "tags": ["factor"],
+    "confidence": 1.0
+  },
+  {
+    "id": "rule_profit_equation",
+    "type": "formula",
+    "term": "Profit",
+    "expression": "Profit = Total Revenue - Total Cost",
+    "domain": "business_studies",
+    "confidence": 1.0
+  },
+  {
+    "id": "rel_land_reward",
+    "type": "relationship",
+    "from": "Land",
+    "to": "Rent",
+    "relation": "earns",
+    "domain": "business_studies"
+  }
+]
